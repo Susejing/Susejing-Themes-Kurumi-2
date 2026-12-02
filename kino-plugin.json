@@ -1,0 +1,153 @@
+{
+  "apiVersion": 26,
+  "name": "Susejing Themes - Kurumi 2",
+  "version": "1.0.0",
+  "description": "Elegant dedicated themes for Kurumi Tokisaki (Date A Live) - Part 2. More intimate and dynamic poses.",
+  "author": "Susejing",
+  "themes": [
+    {
+      "id": "kurumi-lingerie",
+      "name": "Kurumi • Intimate",
+      "colors": {
+        "accent": "#E85A4F",
+        "onAccent": "#FFFFFF",
+        "surface": "#1A0F0F",
+        "onSurface": "#F8E8E8",
+        "surfaceVariant": "#2A1818"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/46.webp",
+          "fit": "top",
+          "dim": 0.78
+        }
+      }
+    },
+    {
+      "id": "kurumi-duo-white",
+      "name": "Kurumi • With Origami",
+      "colors": {
+        "accent": "#C41E3A",
+        "onAccent": "#FFFFFF",
+        "surface": "#0F0A0A",
+        "onSurface": "#F5E6E8",
+        "surfaceVariant": "#1A1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/41.webp",
+          "fit": "top",
+          "dim": 0.70
+        }
+      }
+    },
+    {
+      "id": "kurumi-bed-clock",
+      "name": "Kurumi • Time Bed",
+      "colors": {
+        "accent": "#D4A017",
+        "onAccent": "#1A0A00",
+        "surface": "#1A100A",
+        "onSurface": "#F5EDE0",
+        "surfaceVariant": "#2A1C12"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/34.webp",
+          "fit": "top",
+          "dim": 0.72
+        }
+      }
+    },
+    {
+      "id": "kurumi-clock-angle",
+      "name": "Kurumi • Clock Angle",
+      "colors": {
+        "accent": "#E63946",
+        "onAccent": "#FFFFFF",
+        "surface": "#120A0A",
+        "onSurface": "#F8E8EA",
+        "surfaceVariant": "#1F1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/33.webp",
+          "fit": "top",
+          "dim": 0.68
+        }
+      }
+    },
+    {
+      "id": "kurumi-closeup",
+      "name": "Kurumi • Close Portrait",
+      "colors": {
+        "accent": "#B22222",
+        "onAccent": "#FFFFFF",
+        "surface": "#0F0A0A",
+        "onSurface": "#F5E6E6",
+        "surfaceVariant": "#1A1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/18.webp",
+          "fit": "top",
+          "dim": 0.75
+        }
+      }
+    },
+    {
+      "id": "kurumi-pointing",
+      "name": "Kurumi • Pointing",
+      "colors": {
+        "accent": "#DC143C",
+        "onAccent": "#FFFFFF",
+        "surface": "#0A0A0A",
+        "onSurface": "#F0E0E5",
+        "surfaceVariant": "#151010"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/17.webp",
+          "fit": "top",
+          "dim": 0.70
+        }
+      }
+    },
+    {
+      "id": "kurumi-duo-school",
+      "name": "Kurumi • School Duo",
+      "colors": {
+        "accent": "#C41E3A",
+        "onAccent": "#FFFFFF",
+        "surface": "#0F0A0A",
+        "onSurface": "#F5E6E8",
+        "surfaceVariant": "#1A1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/14.webp",
+          "fit": "top",
+          "dim": 0.65
+        }
+      }
+    },
+    {
+      "id": "kurumi-cat",
+      "name": "Kurumi • Cat Form",
+      "colors": {
+        "accent": "#8B0000",
+        "onAccent": "#FFEEEE",
+        "surface": "#120808",
+        "onSurface": "#F5E0E0",
+        "surfaceVariant": "#1F1010"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/13.webp",
+          "fit": "top",
+          "dim": 0.70
+        }
+      }
+    }
+  ]
+}
