@@ -1,153 +1,239 @@
 {
+  "id": "susejing-themes-kurumi-2",
+  "name": "Susejing Kurumi Part 2",
+  "version": "1.1.0",
   "apiVersion": 26,
-  "name": "Susejing Themes - Kurumi 2",
-  "version": "1.0.0",
-  "description": "Elegant dedicated themes for Kurumi Tokisaki (Date A Live) - Part 2. More intimate and dynamic poses.",
+  "entry": "plugin.js",
+  "description": "Temas elegantes dedicados a Kurumi Tokisaki (Date A Live) - Parte 2. Poses mas intimas y dinamicas.",
   "author": "Susejing",
-  "themes": [
+  "homepage": "https://github.com/Susejing/Susejing-Themes-Kurumi-2",
+  "hosts": [],
+  "categories": ["themes"],
+  "capabilities": ["screen"],
+  "screen": {
+    "label": "Susejing Kurumi 2",
+    "labelEn": "Susejing Kurumi 2",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": ["menu", "settings"]
+  },
+  "appThemes": [
     {
       "id": "kurumi-lingerie",
-      "name": "Kurumi • Intimate",
+      "name": {"es": "Kurumi • Intimate", "en": "Kurumi • Intimate"},
       "colors": {
         "accent": "#E85A4F",
         "onAccent": "#FFFFFF",
-        "surface": "#1A0F0F",
-        "onSurface": "#F8E8E8",
-        "surfaceVariant": "#2A1818"
+        "background": "#1A0F0F",
+        "surface": "#2A1818",
+        "textPrimary": "#F8E8E8",
+        "textSecondary": "#C4A0A0"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/46.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-lingerie",
           "fit": "top",
           "dim": 0.78
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-lingerie",
+          "path": "46.webp",
+          "sha256": "4ae013311afb884c786f38795720750880516ed8d26b1d011bfe1e08ba9339f2",
+          "bytes": 127558
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-duo-white",
-      "name": "Kurumi • With Origami",
+      "name": {"es": "Kurumi • With Origami", "en": "Kurumi • With Origami"},
       "colors": {
         "accent": "#C41E3A",
         "onAccent": "#FFFFFF",
-        "surface": "#0F0A0A",
-        "onSurface": "#F5E6E8",
-        "surfaceVariant": "#1A1212"
+        "background": "#0F0A0A",
+        "surface": "#1A1212",
+        "textPrimary": "#F5E6E8"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/41.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-duo-white",
           "fit": "top",
           "dim": 0.70
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-duo-white",
+          "path": "41.webp",
+          "sha256": "29e1119c5b030bf2967ad3a41a055426e41135da955942855eb8274ffd229287",
+          "bytes": 124804
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-bed-clock",
-      "name": "Kurumi • Time Bed",
+      "name": {"es": "Kurumi • Time Bed", "en": "Kurumi • Time Bed"},
       "colors": {
         "accent": "#D4A017",
         "onAccent": "#1A0A00",
-        "surface": "#1A100A",
-        "onSurface": "#F5EDE0",
-        "surfaceVariant": "#2A1C12"
+        "background": "#1A100A",
+        "surface": "#2A1C12",
+        "textPrimary": "#F5EDE0"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/34.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-bed-clock",
           "fit": "top",
           "dim": 0.72
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-bed-clock",
+          "path": "34.webp",
+          "sha256": "b8f350ba823fc241fd3b617fa71a7a77239e2d646c5c0a8d4b80a6042a6a381d",
+          "bytes": 73016
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-clock-angle",
-      "name": "Kurumi • Clock Angle",
+      "name": {"es": "Kurumi • Clock Angle", "en": "Kurumi • Clock Angle"},
       "colors": {
         "accent": "#E63946",
         "onAccent": "#FFFFFF",
-        "surface": "#120A0A",
-        "onSurface": "#F8E8EA",
-        "surfaceVariant": "#1F1212"
+        "background": "#120A0A",
+        "surface": "#1F1212",
+        "textPrimary": "#F8E8EA"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/33.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-clock-angle",
           "fit": "top",
           "dim": 0.68
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-clock-angle",
+          "path": "33.webp",
+          "sha256": "d13093ccf4863b3838c1381160a561fdc8171a14462e2e7efc00ab3ae2eba8d9",
+          "bytes": 69654
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-closeup",
-      "name": "Kurumi • Close Portrait",
+      "name": {"es": "Kurumi • Close Portrait", "en": "Kurumi • Close Portrait"},
       "colors": {
         "accent": "#B22222",
         "onAccent": "#FFFFFF",
-        "surface": "#0F0A0A",
-        "onSurface": "#F5E6E6",
-        "surfaceVariant": "#1A1212"
+        "background": "#0F0A0A",
+        "surface": "#1A1212",
+        "textPrimary": "#F5E6E6"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/18.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-closeup",
           "fit": "top",
           "dim": 0.75
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-closeup",
+          "path": "18.webp",
+          "sha256": "0fd84e4c599f0cb6f95d6e1fa806eadd7ea5d88ce4670a493027daca688475b1",
+          "bytes": 115748
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-pointing",
-      "name": "Kurumi • Pointing",
+      "name": {"es": "Kurumi • Pointing", "en": "Kurumi • Pointing"},
       "colors": {
         "accent": "#DC143C",
         "onAccent": "#FFFFFF",
-        "surface": "#0A0A0A",
-        "onSurface": "#F0E0E5",
-        "surfaceVariant": "#151010"
+        "background": "#0A0A0A",
+        "surface": "#151010",
+        "textPrimary": "#F0E0E5"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/17.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-pointing",
           "fit": "top",
           "dim": 0.70
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-pointing",
+          "path": "17.webp",
+          "sha256": "42ae93dbb462b5bca6f13b8db919cb6be67ee6b2d01024ad8c17e641c40839c9",
+          "bytes": 125206
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-duo-school",
-      "name": "Kurumi • School Duo",
+      "name": {"es": "Kurumi • School Duo", "en": "Kurumi • School Duo"},
       "colors": {
         "accent": "#C41E3A",
         "onAccent": "#FFFFFF",
-        "surface": "#0F0A0A",
-        "onSurface": "#F5E6E8",
-        "surfaceVariant": "#1A1212"
+        "background": "#0F0A0A",
+        "surface": "#1A1212",
+        "textPrimary": "#F5E6E8"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/14.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-duo-school",
           "fit": "top",
           "dim": 0.65
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-duo-school",
+          "path": "14.webp",
+          "sha256": "340f03c264eeb8ed14d074c6bb8145b423a0cd0af6638e07eb85e2a0d218387c",
+          "bytes": 163864
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-cat",
-      "name": "Kurumi • Cat Form",
+      "name": {"es": "Kurumi • Cat Form", "en": "Kurumi • Cat Form"},
       "colors": {
         "accent": "#8B0000",
         "onAccent": "#FFEEEE",
-        "surface": "#120808",
-        "onSurface": "#F5E0E0",
-        "surfaceVariant": "#1F1010"
+        "background": "#120808",
+        "surface": "#1F1010",
+        "textPrimary": "#F5E0E0"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi-2/main/13.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-cat",
           "fit": "top",
           "dim": 0.70
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-cat",
+          "path": "13.webp",
+          "sha256": "2cd82b55f540a4e35569ea2836ad0777af6807448d5e20962a74a15014bbb452",
+          "bytes": 109590
+        }
+      ],
+      "adjustable": {"background": true}
     }
   ]
 }
