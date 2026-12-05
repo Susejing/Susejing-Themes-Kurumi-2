@@ -1,7 +1,7 @@
 {
   "id": "susejing-themes-kurumi-2",
   "name": "Susejing Kurumi Part 2",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "description": "Temas elegantes dedicados a Kurumi Tokisaki (Date A Live) - Parte 2. Poses mas intimas y dinamicas.",
@@ -497,8 +497,8 @@
     "screen"
   ],
   "screen": {
-    "label": "Susejing Kurumi Part 2",
-    "labelEn": "Susejing Kurumi Part 2",
+    "label": "Kurumi Parte 2",
+    "labelEn": "Kurumi Parte 2",
     "icon": "palette",
     "menuOpens": "screen",
     "opensFrom": [
